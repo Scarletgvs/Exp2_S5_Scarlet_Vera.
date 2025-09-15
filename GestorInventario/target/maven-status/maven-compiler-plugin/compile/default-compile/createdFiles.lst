@@ -1,0 +1,5 @@
+Controlador\GestionInventario.class
+Modelo\Producto.class
+com\mycompany\gestorinventario\GestorInventario.class
+Modelo\Inventario.class
+Vista\MenuPrincipal.class
